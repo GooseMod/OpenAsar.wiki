@@ -6,3 +6,5 @@
 3. Backup your original `app.asar` (rename to `app.asar.backup` / etc)
 4. Install OpenAsar `app.asar` into the original path (you may need to be root on Linux)
 5. Restart Discord via system tray (you can check your version info in settings to see if OpenAsar is installed)
+
+<!-- **If using Linux it is highly recommended to disable write protection** (needing root to overwrite files) for your Discord install if you have it enabled. It is not much of a security defecit as Windows has no write protection as well. This enables updating the asar and potentially host updating further on. -->
