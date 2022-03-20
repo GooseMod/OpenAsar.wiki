@@ -1,6 +1,6 @@
 This wiki page explains the advantages of OpenAsar with the module updater (updating on Linux).
 
-## Parallel downloading and installing
+## Parallel downloading (and installing)
 ### Original
 The original (Discord's) uses a queue system, so it downloads each module one by one, then installs one by one after all have been downloaded, like:
 
