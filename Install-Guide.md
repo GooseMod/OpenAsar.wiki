@@ -5,7 +5,7 @@
  - Linux: depends on how you installed, find your binary path and then `/resources/app.asar`
  - Mac: `/Applications/Discord.app/Contents/Resources/app.asar`
 3. Backup your original `app.asar` (rename to `app.asar.backup` / etc)
-4. Install OpenAsar `app.asar` into the original path (you may need to be root on Linux)
+4. Move downloaded `app.asar` into the original path `app.asar` (you may need to be root on Linux)
 5. Restart Discord via system tray (you can check your version info in settings to see if OpenAsar is installed)
 
 ### Notices
