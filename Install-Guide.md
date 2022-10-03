@@ -12,3 +12,7 @@
 - On Linux **you must have `unzip` installed** (via package manager). You likely do already but ensure if you're having issues with updates / etc as that would cause it.
 
 <!-- **If using Linux it is highly recommended to disable write protection** (needing root to overwrite files) for your Discord install if you have it enabled. It is not much of a security deficit as Windows has no write protection as well. This enables updating the asar and potentially host updating further on. -->
+
+## Uninstall
+1. Find your `app.asar` (see above)
+2. Replace `app.asar` with `app.asar.backup` **if it is over 1MB**, else download the original from https://asar.goose.icu/asar/latest
