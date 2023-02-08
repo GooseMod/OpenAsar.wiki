@@ -1,7 +1,7 @@
 ## Install
 1. [Download latest nightly release](https://github.com/GooseMod/OpenAsar/releases/download/nightly/app.asar)
 2. Find your `app.asar`, it should be `<where the Discord exe is>/resources/app.asar`. Rough (version and naming isn't exact) paths for OSs:
- - Windows: `%localappdata%\Discord\app-1.0.9007\resources\app.asar`
+ - Windows: `%localappdata%\Discord\app-1.0.9010\resources\app.asar`
  - Linux: depends on how you installed, find your binary path and then `/resources/app.asar`
  - Mac: `/Applications/Discord.app/Contents/Resources/app.asar`
 3. Backup your original `app.asar` (rename to `app.asar.backup` / etc)
