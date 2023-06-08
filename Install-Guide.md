@@ -3,7 +3,7 @@
 2. **[Right click here](https://github.com/GooseMod/OpenAsar/releases/download/nightly/app.asar)**, and click save link as
 3. In the Windows file explorer popup, paste what you copied in the top location bar (shown below), and press enter ![image](https://github.com/GooseMod/OpenAsar/assets/19228318/accc64b1-5f15-4661-8aeb-0ebbfdf7a3e5)
 4. Double click the **`app.asar`** (or just `app`) **file**, and confirm replace
-5. Restart Discord using the system tray (**bottom right** small icon), right click the icon > quit. Open Discord again normally.
+5. Restart Discord using the system tray (**bottom right** small icon, **not the taskbar**), right click the icon > quit. Open Discord again normally.
 
 <br>
 
