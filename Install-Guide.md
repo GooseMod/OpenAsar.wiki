@@ -1,7 +1,7 @@
 ## Simple Guide (Windows)
 1. Copy this: `%localappdata%\Discord\app-1.0.9013\resources`
 2. **[Right click here](https://github.com/GooseMod/OpenAsar/releases/download/nightly/app.asar)**, and click save link as
-3. In Windows file explorer popup, paste what you copied in the top location bar (not search bar), and press enter
+3. In the Windows file explorer popup, paste what you copied in the top location bar (shown below), and press enter ![image](https://github.com/GooseMod/OpenAsar/assets/19228318/accc64b1-5f15-4661-8aeb-0ebbfdf7a3e5)
 4. Double click the **`app.asar`** (or just `app`) **file**, and confirm replace
 5. Restart Discord using the system tray (bottom right icon)
 
