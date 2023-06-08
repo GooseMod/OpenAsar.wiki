@@ -1,8 +1,8 @@
 ## Simple Guide (Windows)
 1. Copy this: `%localappdata%\Discord\app-1.0.9013\resources`
-2. **[Right click here](https://github.com/GooseMod/OpenAsar/releases/download/nightly/app.asar)**, and click save link as.
-3. In Windows file explorer popup, paste what you copied in the top location bar (not search bar), and press enter.
-4. Double click the `app.asar` file, and confirm replace.
+2. **[Right click here](https://github.com/GooseMod/OpenAsar/releases/download/nightly/app.asar)**, and click save link as
+3. In Windows file explorer popup, paste what you copied in the top location bar (not search bar), and press enter
+4. Double click the **`app.asar`** (or just `app`) **file**, and confirm replace
 5. Restart Discord using the system tray (bottom right icon)
 
 ## Install
