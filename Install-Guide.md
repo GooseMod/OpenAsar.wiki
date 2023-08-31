@@ -19,7 +19,7 @@
 
 ### Notices
 - On Linux **you must have `unzip` installed** (via package manager). You likely do already but ensure if you're having issues with updates / etc as that would cause it.
-- If you have a `app.orig` or `_app.asar` file, replace and rename that (same name) instead of `app.asar`. Your mod has renamed it.
+- If you have a `app.orig.asar` or `_app.asar` file, replace and rename that (same name) instead of `app.asar`. Your mod has renamed it.
 
 <!-- **If using Linux it is highly recommended to disable write protection** (needing root to overwrite files) for your Discord install if you have it enabled. It is not much of a security deficit as Windows has no write protection as well. This enables updating the asar and potentially host updating further on. -->
 
