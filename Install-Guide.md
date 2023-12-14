@@ -25,4 +25,4 @@
 
 ## Uninstall
 1. Find your `app.asar` (see above)
-2. Replace `app.asar` with `app.asar.backup` **if it is over 1MB**, else download the original from https://asar.goose.icu/asar/latest
+2. Replace `app.asar` with `app.asar.backup` **if it is over 1MB**, else try [reinstalling Discord](https://support.discord.com/hc/en-us/articles/115004307527--Windows-Corrupt-Installation).
